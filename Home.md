@@ -1,1 +1,5 @@
-Welcome to the models wiki!
+**models** repository also commonly referred as **model-zoo** provides easy to use, fast state of the art models as well as data loaders and data preprocessing modules for mlpack library. It also provides utility function required for downloading, extracting and processing image, text and sequential data.
+
+This wiki is meant to provide documentation for development-related tasks as well as simple tutorials for users on Github. Can't seem to find what you are looking for then feel free to open an issue or contact us on the [IRC](https://webchat.freenode.net/#mlpack).
+
+For more information about mlpack, refer to our [GitHub page](https://github.com/mlpack/mlpack) or our [website](https://www.mlpack.org). For simple tutorial like examples, do checkout our [examples repository](https://github.com/mlpack/examples).
