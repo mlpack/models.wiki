@@ -56,8 +56,13 @@ Model will be saved to the specified file.
 List of supported Object classification models is given below.
 |  **Model** | **Usage** | **Available Weights** | **Paper** |
 | --- | --- | --- | --- |
-|  DarkNet&nbsp;19 | DarkNet<CrossEntropyError<>, RandomInitialization, 19>&nbsp;darknet19({imageDepth, imageWidth, imageHeight}, numClasses)| ImageNet |[YOLO9000](https://pjreddie.com/media/files/papers/YOLO9000.pdf)|
-|  DarkNet&nbsp;53 | DarkNet<CrossEntropyError<>, RandomInitialization, 53>&nbsp;darknet53({imageDepth, imageWidth, imageHeight}, numClasses)| ImageNet |[YOLOv3](https://pjreddie.com/media/files/papers/YOLOv3.pdf)|
+|  DarkNet&nbsp;19 | DarkNet<CrossEntropyError<>, RandomInitialization, 19>&nbsp;darknet19({imageChannel, imageWidth, imageHeight}, numClasses)| ImageNet |[YOLO9000](https://pjreddie.com/media/files/papers/YOLO9000.pdf)|
+|  DarkNet&nbsp;53 | DarkNet<CrossEntropyError<>, RandomInitialization, 53>&nbsp;darknet53({imageChannel, imageWidth, imageHeight}, numClasses)| ImageNet |[YOLOv3](https://pjreddie.com/media/files/papers/YOLOv3.pdf)|
+|  ResNet18 | ResNet<CrossEntropyError<>, RandomInitialization, 18> resnet18(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
+|  ResNet34 | ResNet<CrossEntropyError<>, RandomInitialization, 34> resnet34(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
+|  ResNet50 | ResNet<CrossEntropyError<>, RandomInitialization, 50> resnet50(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
+|  ResNet101 | ResNet<CrossEntropyError<>, RandomInitialization, 101> resnet101(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
+|  ResNet152 | ResNet<CrossEntropyError<>, RandomInitialization, 152> resnet152(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
 
 ### i. DarkNet Family
 
