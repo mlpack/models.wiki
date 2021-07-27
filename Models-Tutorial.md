@@ -63,6 +63,7 @@ List of supported Object classification models is given below.
 |  ResNet50 | ResNet<CrossEntropyError<>, RandomInitialization, 50> resnet50(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
 |  ResNet101 | ResNet<CrossEntropyError<>, RandomInitialization, 101> resnet101(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
 |  ResNet152 | ResNet<CrossEntropyError<>, RandomInitialization, 152> resnet152(imageChannel, imageWidth, imageHeight, includeTop, preTrained, numClasses) | ImageNet | [Deep Residual Learning](https://arxiv.org/pdf/1512.03385)|
+|  MobileNetV1 | MobilenetV1 mobilenetv1(imageChannel, imageWidth, imageHeight, alpha, depthMultiplier, includeTop, preTrained, numClasses) | ImageNet | [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/pdf/1704.04861)|
 
 ### i. DarkNet Family
 
